@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Md Sajol Hassan | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#14213d;--soft:#f1f4f9;--line:#d5dce8;--navy:#0f2347;--gold:#c59d46;--on:#fff}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0c1529;--ink:#e8edf6;--soft:#14203a;--line:#2a3857;--navy:#172b54}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:16px/1.4 'Source Sans 3',Arial,sans-serif}
+.wrap{max-width:960px;margin:auto;padding:0 20px}
+header{background:var(--navy);color:var(--on);border-bottom:5px solid var(--gold);padding:28px 0}
+.hero{display:grid;grid-template-columns:1fr 150px;gap:24px;align-items:center}
+h1,h2,.num{font-family:'Libre Caslon Display',Georgia,serif;font-weight:400}
+h1{font-size:clamp(2.2rem,7vw,3.8rem);line-height:1.05}
+header p{margin-top:8px;max-width:60ch}
+.photo{width:150px;aspect-ratio:4/5;border:2px solid var(--gold);display:grid;place-items:center;font-size:2.6rem;position:relative;overflow:hidden}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.btn{display:inline-block;margin:14px 8px 0 0;padding:7px 14px;border:1px solid var(--gold);color:var(--on);text-decoration:none;font-weight:600}
+.btn.main{background:var(--gold);color:#0f2347}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);background:var(--soft)}
+.stats div{padding:14px 10px;text-align:center;border-right:1px solid var(--line)}
+.stats div:last-child{border:0}
+.num{display:block;font-size:2rem;line-height:1.1}
+h2{font-size:1.6rem;border-bottom:2px solid var(--gold);padding-bottom:3px;margin:24px 0 10px}
+p,li{text-align:justify;hyphens:auto}
+.row{display:grid;grid-template-columns:200px 1fr;gap:14px;padding:8px 0;border-bottom:1px solid var(--line)}
+.row b{font-weight:600}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
+ul{padding-left:18px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{background:var(--soft);border-left:3px solid var(--gold);padding:5px 10px}
+footer{margin-top:28px;background:var(--navy);color:var(--on);padding:18px 0}
+footer a{color:var(--on)}
+@media(max-width:640px){.hero,.two,.row{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.row{gap:2px}p,li{text-align:left}}
+</style>
+</head>
+<body>
+<header><div class="wrap hero">
+<div>
+<h1>Md Sajol Hassan</h1>
+<p>BBA student in Accounting and Information Systems at Jagannath University. I teach, analyse data and make content.</p>
+<a class="btn main" href="mailto:sajolhassan01@gmail.com">Email me</a>
+<a class="btn" href="https://github.com/sajolhassann">View GitHub</a>
+</div>
+<div class="photo" aria-label="Portrait">SH<img src="photo.jpg" alt="Md Sajol Hassan" onerror="this.remove()"></div>
+</div></header>
+
+<div class="stats"><div class="wrap" style="display:contents">
+<div><span class="num">3+</span>years teaching</div>
+<div><span class="num">3.40</span>BBA CGPA</div>
+<div><span class="num">10+</span>reels made</div>
+<div><span class="num">6k+</span>views on one reel</div>
+</div></div>
+
+<main class="wrap">
+<h2>Experience</h2>
+<div class="row"><b>Instructor, Insight Academia</b><p>Teaching Accounting and English for more than three years. Received the Best Commerce Teacher Award.</p></div>
+<div class="row"><b>Content maker, Adup</b><p>Creating content and promoting it on social media.</p></div>
+<div class="row"><b>Campus Ambassador, Genesis Foundation</b><p>Representing Jagannath University.</p></div>
+<div class="row"><b>Executive member</b><p>Notredamian Society of Jagannath University. Also a general member of Jagannath University Career Club.</p></div>
+
+<div class="two">
+<section><h2>Education</h2>
+<ul>
+<li><b>BBA, AIS</b>, Jagannath University, CGPA 3.40</li>
+<li><b>HSC</b>, Notre Dame College, GPA 5.00</li>
+<li><b>SSC</b>, Motijheel Government Boys’ High School, GPA 4.56</li>
+</ul></section>
+<section><h2>Achievements</h2>
+<ul>
+<li>Best Commerce Teacher Award, Insight Academia</li>
+<li>Runner-up, “Spotlight Fight” business case competition, Notre Dame College Business Club</li>
+</ul></section>
+</div>
+
+<h2>Skills</h2>
+<div class="chips"><span>SPSS</span><span>R</span><span>Power BI</span><span>Excel</span><span>PowerPoint</span><span>Canva</span><span>CapCut</span><span>Lightroom</span></div>
+
+<h2>Certificates and training</h2>
+<div class="two">
+<ul>
+<li>Data Analytics Job Simulation, Deloitte via Forage (2025)</li>
+<li>Analyzing Data with Power BI, Analytics Vidhya (2026)</li>
+<li>Excel: Formulas &amp; Functions, Analytics Vidhya (2026)</li>
+</ul>
+<ul>
+<li>SPSS for Research, Klassroom</li>
+<li>R Programming, Klassroom</li>
+<li>Ansar 10-day training</li>
+</ul>
+</div>
+</main>
+
+<footer><div class="wrap">Open to campus ambassador, content and data roles. <a href="mailto:sajolhassan01@gmail.com">sajolhassan01@gmail.com</a></div></footer>
+</body>
+</html>
